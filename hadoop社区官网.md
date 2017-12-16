@@ -1,1 +1,5 @@
 * [hadoop官网](http://hadoop.apache.org/)
+* [HBase](http://hbase.apache.org/)
+* [Hive](http://hive.apache.org/)
+* [Spark](http://spark.apache.org/)
+* [ZooKeeper](http://zookeeper.apache.org/)
